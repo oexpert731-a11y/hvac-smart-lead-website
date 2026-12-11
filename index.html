@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional HVAC repair, installation, and maintenance services in Dallas-Fort Worth, Texas.">
+  <title>CoolAir HVAC | Heating & Cooling Experts</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #243247;
+      line-height: 1.6;
+      background: #ffffff;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 18px 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      color: #123b63;
+    }
+
+    .logo span {
+      color: #f07832;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #243247;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: #f07832;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #f07832;
+      color: #ffffff;
+      padding: 13px 23px;
+      border-radius: 6px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #d9601c;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #102f50, #17618b);
+      color: #ffffff;
+      padding: 100px 0;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      margin-bottom: 30px;
+      color: #e7f1f8;
+    }
+
+    .hero .btn {
+      background: #f07832;
+    }
+
+    .trust {
+      padding: 24px 0;
+      background: #f3f7fa;
+      text-align: center;
+      font-weight: 700;
+      color: #123b63;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 34px;
+      color: #123b63;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #68788a;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .service-card {
+      padding: 30px;
+      border: 1px solid #e5eaf0;
+      border-radius: 10px;
+      background: #ffffff;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    }
+
+    .service-card .icon {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      color: #123b63;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: #68788a;
+    }
+
+    .about {
+      background: #f3f7fa;
+    }
+
+    .about-content {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about-content h2 {
+      color: #123b63;
+      font-size: 34px;
+      margin-bottom: 18px;
+    }
+
+    .lead-section {
+      background: #102f50;
+      color: #ffffff;
+    }
+
+    .lead-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .lead-info h2 {
+      font-size: 36px;
+      margin-bottom: 18px;
+    }
+
+    .lead-info p {
+      color: #dbe8f2;
+      margin-bottom: 15px;
+    }
+
+    .lead-form {
+      background: #ffffff;
+      color: #243247;
+      padding: 30px;
+      border-radius: 12px;
+    }
+
+    .lead-form h3 {
+      color: #123b63;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d6dce4;
+      border-radius: 6px;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .lead-form .btn {
+      width: 100%;
+      font-size: 16px;
+    }
+
+    .form-message {
+      margin-top: 15px;
+      color: #176b3a;
+      font-weight: 600;
+      display: none;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: #123b63;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #0c2239;
+      color: #dbe8f2;
+      text-align: center;
+      padding: 25px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .nav {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 70px 0;
+        text-align: center;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .lead-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">CoolAir<span> HVAC</span></a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#quote" class="btn">Get a Free Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Reliable Heating & Cooling for Your Home</h1>
+          <p>
+            Stay comfortable all year with professional HVAC
+            repair, installation, and maintenance services
+            in the Dallas-Fort Worth area.
+          </p>
+          <a href="#quote" class="btn">Request a Free Estimate</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust">
+      Professional HVAC Services | Dallas-Fort Worth, Texas
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our HVAC Services</h2>
+          <p>Complete heating and cooling solutions for your home.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon">❄️</div>
+            <h3>AC Repair</h3>
+            <p>
+              Get help with air conditioning problems
+              and restore comfort to your home.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🔧</div>
+            <h3>HVAC Installation</h3>
+            <p>
+              Professional heating and cooling system
+              installation for your property.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="icon">🏠</div>
+            <h3>System Maintenance</h3>
+            <p>
+              Routine HVAC maintenance to support
+              system efficiency and reliability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-content">
+        <h2>Your Comfort Matters</h2>
+        <p>
+          CoolAir HVAC is a demonstration business website
+          designed to showcase heating and cooling services.
+          Our goal is to make it easy for homeowners to
+          understand available services and request assistance.
+        </p>
+      </div>
+    </section>
+
+    <section class="lead-section" id="quote">
+      <div class="container lead-wrapper">
+
+        <div class="lead-info">
+          <h2>Need HVAC Service?</h2>
+          <p>
+            Tell us what you need. Complete the request form
+            and take the first step toward a more comfortable home.
+          </p>
+          <p>Serving the Dallas-Fort Worth, Texas area.</p>
+        </div>
+
+        <form class="lead-form" id="leadForm">
+          <h3>Request a Free Estimate</h3>
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+              placeholder="Your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+              placeholder="Your phone number" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+              placeholder="Your email address" required>
+          </div>
+
+          <div class="form-group">
+            <label for="service">Select a Service</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option value="AC Repair">AC Repair</option>
+              <option value="HVAC Installation">HVAC Installation</option>
+              <option value="Maintenance">System Maintenance</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">How Can We Help?</label>
+            <textarea id="message" name="message"
+              placeholder="Describe your HVAC needs"></textarea>
+          </div>
+
+          <button type="submit" class="btn">
+            Submit Request
+          </button>
+
+          <p class="form-message" id="formMessage" role="status">
+            Demo submission received. No information has been sent.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Ready to Get Started?</h2>
+        <p>Request an estimate using our contact form.</p>
+        <br>
+        <a href="#quote" class="btn">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        &copy; <span id="year"></span> CoolAir HVAC.
+        Demonstration Website. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    document.getElementById("leadForm").addEventListener(
+      "submit",
+      function(event) {
+        event.preventDefault();
+
+        const message = document.getElementById("formMessage");
+        message.style.display = "block";
+
+        this.reset();
+      }
+    );
+  </script>
+
+</body>
+</html>
